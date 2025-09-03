@@ -1,0 +1,13 @@
+<odoo>
+        <!-- Root menu under Settings -->
+        <menuitem id="menu_artify_theme_root"
+                  name="Artify Theme"
+                  parent="base.menu_administration"
+                  sequence="100"/>
+        <!-- Settings submenu -->
+        <menuitem id="menu_artify_theme_settings"
+                  name="Theme Settings"
+                  parent="menu_artify_theme_root"
+                  action="action_artify_theme_settings"
+                  sequence="110"/>
+</odoo>

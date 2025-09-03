@@ -1,0 +1,17 @@
+/* Light Theme */
+.theme-light .o_web_client {
+    background-color: #ffffff;
+    color: #000000;
+}
+
+/* Dark Theme */
+.theme-dark .o_web_client {
+    background-color: #1e1e1e;
+    color: #eeeeee;
+}
+
+/* Green Theme */
+.theme-green .o_web_client {
+    background-color: #e8f5e9;
+    color: #1b5e20;
+}

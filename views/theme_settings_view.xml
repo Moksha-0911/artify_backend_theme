@@ -1,0 +1,17 @@
+<odoo>
+    <record id="view_artify_theme_settings_form" model="ir.ui.view">
+        <field name="name">artify.theme.settings.form</field>
+        <field name="model">artify.theme.settings</field>
+        <field name="arch" type="xml">
+            <form string="Artify Theme Settings">
+                <group>
+                    <field name="theme_name"/>
+                    <field name="primary_color" widget="color"/>
+                    <field name="secondary_color" widget="color"/>
+                    <field name="active"/>
+                </group>
+            </form>
+        </field>
+    </record>
+
+</odoo>

@@ -1,0 +1,13 @@
+<odoo>
+    <template id="artify_dynamic_styles" inherit_id="web.layout">
+        <xpath expr="//head" position="inside">
+            <t t-set="settings" t-value="request.env['artify.theme.settings'].sudo().search([], limit=1)"/>
+            <style t-if="settings">
+                :root {
+                    --artify-primary-color: <t t-esc="settings.primary_color"/>;
+                    --artify-secondary-color: <t t-esc="settings.secondary_color"/>;
+                    }
+            </style>
+        </xpath>
+    </template>
+</odoo>

@@ -1,0 +1,9 @@
+<odoo>
+    <record id="action_artify_theme_settings" model="ir.actions.act_window">
+        <field name="name">Theme Settings</field>
+        <field name="res_model">artify.theme.settings</field>
+        <field name="view_mode">form</field>
+        <field name="target">current</field>
+    </record>
+
+</odoo>

@@ -1,0 +1,18 @@
+:root {
+    --primary-color: #3eb0ac;
+    --secondary-color: #ffffff;
+}
+
+.btn-primary {
+    background-color: var(--primary-color) !important;
+    border-color: var(--primary-color) !important;
+    color: white;
+}
+
+.navbar, .o_menu_systray {
+    background-color: var(--primary-color);
+}
+
+body {
+    background-color: var(--secondary-color);
+}

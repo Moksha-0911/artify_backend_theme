@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <templates xml:space="preserve">
+        <t t-name="artify_backend_theme.ThemeSwitcher" owl="1">
+            <div style="position:fixed;top:100px;right:20px;background:white;padding:1rem;border:1px solid #ccc;z-index:9999;border-radius:6px;">
+                <label>Primary Color</label>
+                <input type="color" t-model="primaryColor" />
+                <label>Secondary Color</label>
+                <input type="color" t-model="secondaryColor" />
+                <button class="btn btn-primary mt-2" t-on-click="saveColors">Save</button>
+            </div>
+        </t>
+    </templates>
+</odoo>
